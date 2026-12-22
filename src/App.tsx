@@ -10,6 +10,11 @@ import {
   X,
 } from 'lucide-react';
 import { aboutData, projectsData } from './data/content';
+import reactLogo from './assets/tech/react.svg';
+import typescriptLogo from './assets/tech/typescript-icon.svg';
+import pythonLogo from './assets/tech/python.svg';
+import azureLogo from './assets/tech/microsoft-azure.svg';
+import n8nLogo from './assets/tech/n8n-icon.svg';
 import './App.css';
 
 const navLinks = [
@@ -63,11 +68,11 @@ const stackGroups = [
 ];
 
 const techCards = [
-  { mark: '⚛', name: 'React', detail: 'Interfaces & product systems' },
-  { mark: 'TS', name: 'TypeScript', detail: 'Reliable application code' },
-  { mark: 'Py', name: 'Python', detail: 'Backends, data & AI' },
-  { mark: 'Az', name: 'Microsoft Azure', detail: 'Cloud infrastructure' },
-  { mark: '↗', name: 'n8n', detail: 'Workflow automation' },
+  { logo: reactLogo, color: '#00bada', name: 'React', detail: 'Interfaces & product systems' },
+  { logo: typescriptLogo, color: '#3178c6', name: 'TypeScript', detail: 'Reliable application code' },
+  { logo: pythonLogo, color: '#ecad16', name: 'Python', detail: 'Backends, data & AI' },
+  { logo: azureLogo, color: '#0095df', name: 'Microsoft Azure', detail: 'Cloud infrastructure' },
+  { logo: n8nLogo, color: '#ea4b71', name: 'n8n', detail: 'Workflow automation' },
 ];
 
 function App() {
@@ -175,11 +180,9 @@ function App() {
               <div className="project-track" style={{ transform: `translateX(-${activeProject * 100}%)` }}>
                 {featuredProjects.map((project, index) => (
                   <article className="project-slide" key={project.title} aria-hidden={activeProject !== index}>
-                    <div className="project-visual" aria-hidden="true">
-                      <span>{String(index + 1).padStart(2, '0')}</span>
-                      <strong>{project.title.slice(0, 2).toUpperCase()}</strong>
-                      <small>{project.category ?? 'Project'}</small>
-                    </div>
+                    {project.preview && (
+                      <img className="project-visual" src={project.preview.src} alt={project.preview.alt} width="600" height="480" />
+                    )}
                     <div className="project-copy">
                       <div className="project-meta"><span>Featured {String(index + 1).padStart(2, '0')}</span><span>{project.category ?? 'Project'}</span></div>
                       <h3>{project.title}</h3>
@@ -262,7 +265,7 @@ function App() {
                 type="button"
                 onMouseEnter={() => setActiveTech((current) => (current + 1) % techCards.length)}
                 onClick={() => setActiveTech((current) => (current + 1) % techCards.length)}
-                aria-label="Cycle through featured technologies"
+                aria-label={`Showing ${techCards[activeTech].name}. Show next technology`}
               >
                 {techCards.map((technology, index) => {
                   const position = (index - activeTech + techCards.length) % techCards.length;
@@ -270,9 +273,10 @@ function App() {
                     <span
                       className="tech-card"
                       key={technology.name}
-                      style={{ '--card-position': position } as CSSProperties}
+                      aria-hidden={position !== 0}
+                      style={{ '--card-position': position, '--brand': technology.color } as CSSProperties}
                     >
-                      <span className="tech-mark">{technology.mark}</span>
+                      <span className="tech-mark"><img src={technology.logo} alt="" /></span>
                       <span className="tech-card-copy"><strong>{technology.name}</strong><small>{technology.detail}</small></span>
                       <span className="tech-card-number">0{index + 1}</span>
                     </span>

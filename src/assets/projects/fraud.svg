@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#153833">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#daf2e9"/><stop offset="1" stop-color="#72b8aa"/></linearGradient>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#56ceb3" stop-opacity=".65"/><stop offset="1" stop-color="#56ceb3" stop-opacity=".04"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%"><feDropShadow dy="14" stdDeviation="14" flood-color="#0b493f" flood-opacity=".23"/></filter>
+    <path id="curve" d="M86 243Q105 239 119 222T156 226T199 212T242 215T289 185T330 197T370 173L400 144Q416 128 432 164T465 189T514 215"/>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <rect x="54" y="38" width="492" height="404" rx="18" fill="white" filter="url(#shadow)"/>
+  <path d="M54 102V56q0-18 18-18h456q18 0 18 18v46" fill="#103b37"/>
+  <path d="M97 53l15 6v10q0 11-15 18-15-7-15-18V59z" fill="#8de5c7"/>
+  <path d="M90 69l5 5 9-10" fill="none" stroke="#103b37" stroke-width="3"/>
+  <text x="127" y="77" font-size="22" font-weight="bold" fill="white">Risk overview</text>
+  <circle cx="460" cy="70" r="5" fill="#8de5c7"/>
+  <text x="474" y="76" font-size="16" fill="#dafff4">Live</text>
+  <text x="85" y="141" font-size="18" font-weight="bold">Transaction activity</text>
+  <path d="M86 166h428M86 198h428M86 230h428M86 262h428" stroke="#dae5e2"/>
+  <use href="#curve" fill="none" stroke="#008974" stroke-width="4"/>
+  <path d="M86 243Q105 239 119 222T156 226T199 212T242 215T289 185T330 197T370 173L400 144Q416 128 432 164T465 189T514 215V262H86Z" fill="url(#area)"/>
+  <path stroke="#c6573b" stroke-dasharray="4 4" d="M410 140v122"/>
+  <circle cx="410" cy="140" r="15" fill="#ff7248" opacity=".25"/>
+  <circle cx="410" cy="140" r="8" fill="#ed623a" stroke="#fff" stroke-width="3"/>
+  <g font-size="14" fill="#506e69"><text x="84" y="284">06:00</text><text x="214" y="284">10:00</text><text x="344" y="284">14:00</text><text x="476" y="284">18:00</text></g>
+  <text x="85" y="326" font-size="18" font-weight="bold">Recent transactions</text>
+  <path stroke="#dae5e2" d="M85 341h430m-430 44h430"/>
+  <g font-size="16">
+    <text x="85" y="369">#TX-8421</text><text x="228" y="369">₦285,000</text>
+    <text x="85" y="414">#TX-8420</text><text x="228" y="414">₦12,500</text>
+    <rect x="400" y="349" width="114" height="28" rx="14" fill="#ffeadf"/>
+    <rect x="400" y="394" width="114" height="28" rx="14" fill="#def7ed"/>
+    <g text-anchor="middle" font-weight="bold" font-size="14"><text x="457" y="368" fill="#a93613">Flagged</text><text x="457" y="413" fill="#086449">Approved</text></g>
+  </g>
+</svg>

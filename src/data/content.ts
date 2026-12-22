@@ -1,4 +1,9 @@
+import clipIt from '../assets/projects/clipit.svg';
+import fraud from '../assets/projects/fraud.svg';
+import career from '../assets/projects/career.svg';
+
 export interface Project {
+  preview?: { src: string; alt: string };
   title: string;
   summary: string;
   techStack: string[];
@@ -11,6 +16,7 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     title: 'ClipIt',
+    preview: { src: clipIt, alt: 'Illustration of a sunset video with a selected clip on the editing timeline' },
     summary: 'A robust video clipping platform featuring a customized backend and frontend ecosystem for seamless media management and content creation at scale.',
     techStack: ['Python', 'React', 'TypeScript', 'AI Integration', 'FFmpeg'],
     videoSrc: 'https://www.w3schools.com/html/mov_bbb.mp4',
@@ -18,6 +24,7 @@ export const projectsData: Project[] = [
   },
   {
     title: 'Fraud Detection Dashboard',
+    preview: { src: fraud, alt: 'Illustrated transaction chart with an unusual spike and a payment flagged for review' },
     summary: 'AI-powered profile analytics and investigation dashboard with real-time transaction review, approve/block actions, client blacklisting, and an integrated LLM-based investigative chat.',
     techStack: ['Next.js', 'TypeScript', 'Azure SWA', 'AI Chat', 'Tailwind CSS'],
     category: 'Full-Stack',
@@ -25,6 +32,7 @@ export const projectsData: Project[] = [
   },
   {
     title: 'CareerCrafter AI',
+    preview: { src: career, alt: 'Example CV and matching cover letter tailored to a product design role' },
     summary: 'An AI-powered application that generates professional CVs and cover letters from user input, leveraging the Gemini API for intelligent content generation.',
     techStack: ['React', 'TypeScript', 'Gemini AI', 'Vite'],
     category: 'AI / Automation',

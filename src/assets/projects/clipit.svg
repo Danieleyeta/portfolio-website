@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 480" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#ffebc7"/><stop offset="1" stop-color="#efa06c"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cb5b50"/><stop offset=".49" stop-color="#ffae59"/><stop offset="1" stop-color="#ffe69e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dy="18" stdDeviation="16" flood-color="#772d1c" flood-opacity=".35"/>
+    </filter>
+    <clipPath id="frame"><rect width="468" height="205" rx="7"/></clipPath>
+    <g id="landscape" clip-path="url(#frame)">
+      <rect width="468" height="205" fill="url(#sky)"/>
+      <circle cx="308" cy="81" r="49" fill="#fff1b8"/>
+      <path fill="#fff0ae" opacity=".55" d="M25 59l102-4 45 4zm166 13 74-3 86 3zm151-28 72-3 56 3z"/>
+      <path fill="#dc6352" d="M0 50l43 22 41-9 42 36 58-30 41 26 35-8 42 20 69-30 34 6 63-51v173H0"/>
+      <path fill="#994055" d="M0 89l59-12 51 29 61-7 56 33 64-20 42 2 62-25 20 4 53-29v141H0"/>
+      <path fill="#ffbd73" d="M124 127h248v78H124z"/>
+      <path stroke="#ffe69e" stroke-width="2" d="M276 129h44m-55 6h60m-40 7h43m-70 5h39m-12 6h30m-44 5h47"/>
+      <path fill="#552d4a" d="M0 60l82 50 53 2 44 15 77 11-42 5-19 8 39 7L0 205zm468 23-56 20-34 19-75 11 49 8 116 50z"/>
+      <path fill="#281f35" d="M0 117l37-4 49 29 62 13 51 25 67 6 39 19H0z"/>
+      <path fill="#281f35" d="M468 108l-46 17-37 22-52 4-41 21-70 33h246z"/>
+      <path fill="none" stroke="#542335" stroke-width="2.5" stroke-linecap="round" d="M121 40q7-2 12 4 3-7 10-8m20-12q5 0 8 4 2-5 7-6m-10 30q5-2 9 3 3-6 9-6"/>
+    </g>
+    <pattern id="film" x="66" y="343" width="78" height="40" patternUnits="userSpaceOnUse">
+      <use xlink:href="#landscape" transform="scale(.167 .196)"/>
+      <path stroke="#16151b" stroke-width="3" d="M0 0v40"/>
+    </pattern>
+    <pattern id="sound" width="96" height="26" patternUnits="userSpaceOnUse">
+      <path stroke="#b1a3ea" stroke-width="3" d="M2 10v6m6-10v14m6-18v22m6-17v12m6-8v4m6-7v10m6-14v18m6-17v16m6-12v8m6-10v12m6-14v16m6-19v22m6-15v8m6-7v6m6-12v18m6-14v10"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <rect x="44" y="34" width="512" height="412" rx="19" fill="#1c1a22" filter="url(#shadow)"/>
+  <path fill="#ff9961" d="M67 52v20l16-10zm15 0v5l9 5-9 5v5l16-10z"/>
+  <text x="105" y="69" font-size="21" fill="white" font-weight="bold">ClipIt</text>
+  <rect x="413" y="47" width="121" height="30" rx="7" fill="#ffad73"/>
+  <text x="473" y="67" text-anchor="middle" font-size="15" font-weight="bold" fill="#28161a">Export clip ↗</text>
+  <use xlink:href="#landscape" x="66" y="90"/>
+  <path fill="white" d="M68 308v16l13-8z" />
+  <text x="95" y="322" fill="white" font-size="15" font-family="monospace">00:18 <tspan fill="#b3afbf">/ 00:42</tspan></text>
+  <path stroke="#dddbe6" stroke-width="2" fill="none" d="M516 314v-6h6m6 0h6v6m0 4v6h-6m-6 0h-6v-6"/>
+  <rect x="66" y="343" width="468" height="40" fill="url(#film)" rx="4"/>
+  <path fill="#13121a" opacity=".68" d="M66 343h97v40H66zm353 0h115v40H419z"/>
+  <rect x="163" y="342" width="256" height="42" fill="none" stroke="#ffac67" stroke-width="4" rx="3"/>
+  <path stroke="#ffac67" stroke-width="10" d="M164 343v40m254-40v40"/>
+  <g transform="translate(66 394)">
+    <rect width="468" height="26" rx="4" fill="#48406e"/>
+    <rect width="468" height="26" fill="url(#sound)"/>
+  </g>
+  <path stroke="white" stroke-width="2" d="M267 336v89"/>
+  <path fill="white" d="M260 332h14v6l-7 7-7-7z"/>
+</svg>

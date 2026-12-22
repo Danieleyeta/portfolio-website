@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#342951">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f1ebff"/><stop offset="1" stop-color="#ac9be1"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="190%" height="200%"><feDropShadow dx="3" dy="13" stdDeviation="13" flood-color="#35205c" flood-opacity=".24"/></filter>
+    <g id="lines" stroke-width="5" stroke-linecap="round" stroke="#ccc8d9">
+      <path d="M0 0h220M0 14h199M0 28h210M0 42h120"/>
+    </g>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <g transform="translate(312 60) rotate(10)">
+    <rect width="241" height="325" rx="8" fill="#faf8ff" filter="url(#shadow)"/>
+    <text x="81" y="50" font-size="20" font-weight="bold">Cover letter</text>
+    <use href="#lines" transform="translate(23 78) scale(.86 1)"/>
+    <use href="#lines" transform="translate(23 144) scale(.86 1)"/>
+    <use href="#lines" transform="translate(23 210) scale(.86 1)"/>
+    <path d="M113 292q41-47 29-18t13 3q0 12 13 4t27-3" fill="none" stroke="#795bb1" stroke-width="2"/>
+  </g>
+  <g transform="translate(64 56) rotate(-5)">
+    <rect width="302" height="390" rx="9" fill="white" filter="url(#shadow)"/>
+    <rect x="28" y="30" width="54" height="54" rx="27" fill="#ded4ff"/>
+    <circle cx="55" cy="50" r="10" fill="#6247ab"/>
+    <path d="M37 75q18-27 36 0a27 27 0 0 1-36 0" fill="#6247ab"/>
+    <text x="96" y="52" font-size="24" font-weight="bold">Ada Okafor</text>
+    <text x="96" y="75" font-size="16" fill="#7453b6">Product designer</text>
+    <path d="M30 105h242" stroke="#e4dfee" stroke-width="2"/>
+    <g font-size="17" font-weight="bold">
+      <text x="30" y="140">Profile</text>
+      <text x="30" y="231">Experience</text>
+      <text x="30" y="337">Skills</text>
+    </g>
+    <use href="#lines" x="32" y="159"/>
+    <use href="#lines" x="32" y="252"/>
+    <path stroke="#a28ad9" stroke-linecap="round" stroke-width="9" d="M34 357h51m22 0h70m22 0h46"/>
+  </g>
+  <g transform="translate(288 266)">
+    <rect width="264" height="68" rx="14" fill="#49317e" filter="url(#shadow)"/>
+    <path fill="#ede1ff" d="M36 15q2 18 18 20-16 2-18 20-2-18-18-20 16-2 18-20m17-6q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9"/>
+    <text x="72" y="41" font-size="19" font-weight="bold" fill="white">Tailored to the role</text>
+  </g>
+</svg>
