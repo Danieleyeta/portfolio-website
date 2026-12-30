@@ -1,3 +1,4 @@
+import churchLive from '../assets/projects/church-live.svg';
 import current from '../assets/projects/current.svg';
 import clipIt from '../assets/projects/clipit.svg';
 import fraud from '../assets/projects/fraud.svg';
@@ -15,6 +16,14 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
+  {
+    title: 'Church Live Assistant',
+    preview: { src: churchLive, alt: 'A spoken verse matched to Psalm 23, ready for an operator to review before projection' },
+    summary: 'A Windows prototype that listens offline for Bible verses and song lyrics. An operator reviews each match before it appears on screen, and the choir can follow along on their phones.',
+    techStack: ['Electron', 'TypeScript', 'Node.js', 'sherpa-onnx'],
+    category: 'Desktop / AI',
+    githubUrl: 'https://github.com/Danieleyeta/church-live-assistant',
+  },
   {
     title: 'Current',
     preview: { src: current, alt: 'Illustrated Current briefing with a satellite story and a list of the latest technology news' },
@@ -46,6 +55,36 @@ export const projectsData: Project[] = [
     techStack: ['React', 'TypeScript', 'Gemini AI', 'Vite'],
     category: 'AI / Automation',
     githubUrl: 'https://github.com/Danieleyeta/careercrafter-AI',
+  },
+  {
+    title: 'Meeting Copilot',
+    summary: 'Transcribes meetings, picks out questions and suggests answers with citations from workspace documents.',
+    techStack: ['Electron', 'React', 'ASP.NET Core', 'Azure Speech', 'pgvector'],
+    category: 'Desktop / AI',
+  },
+  {
+    title: 'Northstar',
+    summary: 'Ranks jobs, internships and funding opportunities against a CV, then helps applicants prepare documents and track follow-ups.',
+    techStack: ['React', 'TypeScript', 'Vite', 'Supabase'],
+    category: 'AI / Automation',
+  },
+  {
+    title: 'Estate Visitor Access',
+    summary: 'A demo where residents issue visitor passes and approve unexpected guests while gate staff verify arrivals and record departures.',
+    techStack: ['React', 'TypeScript', 'ASP.NET Core', 'PostgreSQL'],
+    category: 'Progressive web app',
+  },
+  {
+    title: 'HR Operations Suite',
+    summary: 'A role-based demo covering hiring, onboarding and leave requests from the perspectives of employees, managers and HR staff.',
+    techStack: ['React', 'Fluent UI', 'ASP.NET Core', 'SQL Server'],
+    category: 'Full-Stack',
+  },
+  {
+    title: 'Private Story Gallery',
+    summary: 'A multimedia story site that checks visitor access before serving each photo, video or audio recording.',
+    techStack: ['HTML', 'JavaScript', 'Cloudflare Workers'],
+    category: 'Web',
   },
   {
     title: 'GreatKart',

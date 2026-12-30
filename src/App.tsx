@@ -179,7 +179,7 @@ function App() {
             <div className="project-viewport">
               <div className="project-track" style={{ transform: `translateX(-${activeProject * 100}%)` }}>
                 {featuredProjects.map((project, index) => (
-                  <article className="project-slide" key={project.title} aria-hidden={activeProject !== index}>
+                  <article className="project-slide" key={project.title} aria-hidden={activeProject !== index} inert={activeProject !== index}>
                     {project.preview && (
                       <img className="project-visual" src={project.preview.src} alt={project.preview.alt} width="600" height="480" />
                     )}
@@ -234,11 +234,17 @@ function App() {
             {remainingProjects.map((project, index) => (
               <article className="archive-row" key={project.title}>
                 <span>{String(featuredProjects.length + index + 1).padStart(2, '0')}</span>
-                <div><h3>{project.title}</h3><p>{project.category ?? 'Project'} · {project.techStack.join(', ')}</p></div>
-                <div className="archive-actions">
-                  {project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Site <ArrowUpRight size={15} /></a>}
-                  {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noreferrer">Code <ArrowUpRight size={15} /></a>}
+                <div>
+                  <h3>{project.title}</h3>
+                  <p className="archive-summary">{project.summary}</p>
+                  <p>{project.category ?? 'Project'} · {project.techStack.join(', ')}</p>
                 </div>
+                {(project.liveUrl || project.githubUrl) && (
+                  <div className="archive-actions">
+                    {project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Site <ArrowUpRight size={15} /></a>}
+                    {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noreferrer">Code <ArrowUpRight size={15} /></a>}
+                  </div>
+                )}
               </article>
             ))}
           </div>

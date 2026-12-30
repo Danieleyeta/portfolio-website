@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#faf8ff">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#d5e5ff"/><stop offset="1" stop-color="#8c97dc"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#45477c"/><stop offset=".62" stop-color="#997dac"/><stop offset="1" stop-color="#ffbf88"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dy="16" stdDeviation="15" flood-color="#23244c" flood-opacity=".36"/>
+    </filter>
+    <clipPath id="screen"><rect x="68" y="105" width="464" height="192" rx="10"/></clipPath>
+    <pattern id="wave" width="98" height="52" patternUnits="userSpaceOnUse">
+      <path d="M3 21v10m7-13v16m7-19v22m7-31v40m7-33v26m7-18v10m7-12v14m7-19v24m7-19v14m7-27v40m7-36v32m7-24v16m7-12v8m7-10v12" stroke="#a4b5ff" stroke-width="3.5" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <rect x="45" y="37" width="510" height="406" rx="20" fill="#171c32" filter="url(#shadow)"/>
+  <path d="M71 66q9-2 17 3 8-5 17-3v19q-9-2-17 3-8-5-17-3zM88 69v19" stroke="#acbaff" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="120" y="84" font-size="23" font-weight="bold">Church Live</text>
+  <circle cx="435" cy="76" r="5" fill="#89ebc5"/>
+  <text x="450" y="82" font-size="17" fill="#afeedb">Listening</text>
+  <g clip-path="url(#screen)">
+    <rect x="68" y="105" width="464" height="192" fill="url(#sky)"/>
+    <circle cx="411" cy="253" r="29" fill="#ffe3a5"/>
+    <path d="M68 241l70-34 92 47 52-16 86 27 101-36 68-12v81H68" fill="#655987"/>
+    <path d="M68 263l97-20 107 31 68-17 85 18 77-35 40-8v69H68" fill="#42416a"/>
+    <path d="M68 258q117-10 270 36 84-43 209-29v38H68" fill="#2c2d51"/>
+    <text x="300" y="151" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="3">PSALM 23:1</text>
+    <text x="300" y="192" text-anchor="middle" font-size="29" font-family="Georgia,serif">The Lord is my shepherd<tspan x="300" dy="34">I shall not want.</tspan></text>
+  </g>
+  <g transform="translate(68 308)">
+    <rect width="464" height="52" fill="url(#wave)"/>
+    <path stroke="#fff" stroke-width="2" d="M232 0v52"/>
+  </g>
+  <path d="M68 370h464" stroke="#373e5d"/>
+  <text x="70" y="412" font-size="19" font-weight="bold">Verse matched</text>
+  <rect x="344" y="384" width="188" height="43" rx="9" fill="#c5ceff"/>
+  <text x="438" y="412" font-size="17" text-anchor="middle" font-weight="bold" fill="#191e39">Show on screen ↵</text>
+</svg>

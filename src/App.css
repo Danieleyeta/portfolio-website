@@ -115,6 +115,7 @@ button { color: inherit; font: inherit; }
 .archive-row > span { color: var(--faint); font: 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace; }
 .archive-row h3 { margin: 0 0 6px; font-size: 19px; letter-spacing: -.025em; }
 .archive-row p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.archive-row .archive-summary { max-width: 68ch; margin-bottom: 10px; font-size: 15px; line-height: 1.55; }
 .archive-actions { display: flex; gap: 18px; }
 .archive-actions a { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; }
 .archive-actions a:hover { color: var(--accent); }
@@ -228,8 +229,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .section-heading h2, .about h2 { font-size: 39px; }
   .project-copy h3 { font-size: 36px; }
   .project-controls { grid-template-columns: 1fr auto; }
-  .project-dots button { width: 24px; }
-  .project-dots button.is-active { width: 40px; }
+  .project-dots button { width: min(6vw, 24px); }
+  .project-dots button.is-active { width: min(10vw, 40px); }
   .project-count { display: none; }
   .archive-row { grid-template-columns: 34px 1fr; gap: 12px; }
   .archive-actions { grid-column: 2; }
