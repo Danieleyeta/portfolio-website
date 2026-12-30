@@ -97,9 +97,10 @@ button { color: inherit; font: inherit; }
 .project-actions a { display: inline-flex; align-items: center; gap: 7px; padding-bottom: 4px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 700; transition: color 180ms ease, border-color 180ms ease; }
 .project-actions a:hover { color: var(--accent); border-color: var(--accent); }
 .project-controls { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 20px; padding: 18px 0; border-top: 1px solid var(--line); }
-.project-dots { display: flex; align-items: center; gap: 8px; }
-.project-dots button { width: 34px; height: 3px; padding: 0; border: 0; background: var(--line); cursor: pointer; transition: width 200ms ease, background 200ms ease; }
-.project-dots button.is-active { width: 56px; background: var(--accent); }
+.project-dots { display: flex; align-items: center; max-width: 400px; }
+.project-dots button { flex: 1; height: 32px; padding: 0 3px; border: 0; background: transparent; cursor: pointer; }
+.project-dots button::after { content: ''; display: block; height: 3px; background: var(--line); transition: background 200ms ease; }
+.project-dots button:is(.is-active, :hover)::after { background: var(--accent); }
 .project-count { color: var(--faint); font: 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; }
 .project-arrows { justify-self: end; display: flex; gap: 8px; }
 .project-arrows button { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer; transition: color 180ms ease, background 180ms ease, transform 180ms ease; }
@@ -224,14 +225,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .contact-list a { grid-template-columns: 150px 1fr auto; }
 }
 
+@media (max-width: 680px) {
+  .project-controls { grid-template-columns: 1fr auto; gap: 4px 12px; padding: 8px 0 14px; }
+  .project-dots { grid-column: 1 / -1; max-width: none; }
+}
+
 @media (max-width: 540px) {
   .hero h1 { font-size: clamp(36px, 10.5vw, 44px); }
   .section-heading h2, .about h2 { font-size: 39px; }
   .project-copy h3 { font-size: 36px; }
-  .project-controls { grid-template-columns: 1fr auto; }
-  .project-dots button { width: min(6vw, 24px); }
-  .project-dots button.is-active { width: min(10vw, 40px); }
-  .project-count { display: none; }
   .archive-row { grid-template-columns: 34px 1fr; gap: 12px; }
   .archive-actions { grid-column: 2; }
   .stack-groups { grid-template-columns: 1fr; }

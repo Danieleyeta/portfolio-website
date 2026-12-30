@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#1d483b">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f8efd3"/><stop offset="1" stop-color="#c0cc93"/></linearGradient>
+    <filter id="shade" x="-30%" y="-35%" width="160%" height="180%">
+      <feDropShadow dy="14" stdDeviation="13" flood-color="#1d483b" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <g stroke="#fff9e7" stroke-width="16" fill="none" opacity=".7">
+    <path d="M-10 80l430 208 217-69M133-21L-20 310m319 191L579-20M8 413l398-147M475 277l80 215M340 24l282 143"/>
+  </g>
+  <rect x="81" y="32" width="304" height="416" rx="29" filter="url(#shade)"/>
+  <rect x="90" y="41" width="286" height="398" rx="22" fill="#fffff9"/>
+  <path d="M205 55h56" stroke="#1d483b" stroke-width="6" stroke-linecap="round"/>
+  <text x="233" y="103" font-size="25" text-anchor="middle" font-weight="bold">Visitor pass</text>
+  <rect x="133" y="123" width="200" height="200" fill="#edf2df" rx="14"/>
+  <g transform="translate(157 147)" fill="none" stroke="#1d483b" stroke-width="8">
+    <path d="M4 4h48v48H4zM100 4h48v48h-48zM4 100h48v48H4z"/>
+    <path stroke-width="21" d="M18 28h20m76 0h20M18 124h20"/>
+    <path d="M68 0v16h16V0M64 30h20v22H68v16H36v12H0m4-16h16m36 20h12v-8h16v24H68v22h16v26H64m36-84h28v12h24M96 88h16v12h12V88h24v20h-12v16h16m-52-16v16h20v24h-20v-12m36 4h16"/>
+  </g>
+  <path stroke="#adc3ac" stroke-dasharray="5 5" d="M109 346h246"/>
+  <g text-anchor="middle"><text x="233" y="376" font-size="15" letter-spacing="2">SINGLE ENTRY</text><text x="233" y="408" font-size="21" font-weight="bold">Main gate</text></g>
+  <g transform="translate(319 202)">
+    <rect width="232" height="142" rx="17" fill="#fff" filter="url(#shade)"/>
+    <circle cx="43" cy="44" r="23" fill="#d8f3dc"/>
+    <path d="M32 44l8 8 15-17" fill="none" stroke="#19734b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="79" y="41" font-size="19" font-weight="bold">Pass verified</text>
+    <text x="79" y="63" font-size="15" fill="#507363">Ready for entry</text>
+    <rect x="19" y="86" width="194" height="39" rx="9"/>
+    <text x="116" y="112" font-size="17" text-anchor="middle" fill="white" font-weight="bold">Admit visitor →</text>
+  </g>
+</svg>

@@ -211,7 +211,7 @@ function App() {
                   />
                 ))}
               </div>
-              <span className="project-count">0{activeProject + 1} / 0{featuredProjects.length}</span>
+              <span className="project-count">{String(activeProject + 1).padStart(2, '0')} / {String(featuredProjects.length).padStart(2, '0')}</span>
               <div className="project-arrows">
                 <button type="button" onClick={showPreviousProject} aria-label="Previous project">←</button>
                 <button type="button" onClick={showNextProject} aria-label="Next project">→</button>

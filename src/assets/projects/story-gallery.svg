@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#422944">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f7dfeb"/><stop offset="1" stop-color="#bda3ce"/></linearGradient>
+    <filter id="shade" x="-30%" y="-35%" width="160%" height="180%">
+      <feDropShadow dy="14" stdDeviation="13" flood-color="#422944" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#805895"/><stop offset=".54" stop-color="#f49491"/><stop offset="1" stop-color="#ffcf8c"/></linearGradient>
+    <clipPath id="photo"><rect x="17" y="17" width="318" height="236" rx="4"/></clipPath>
+  </defs>
+  <g transform="translate(197 36) rotate(10)">
+    <rect width="348" height="341" rx="9" fill="#fff" filter="url(#shade)"/>
+    <rect x="16" y="16" width="316" height="234" fill="#82aaaf"/>
+    <path d="M17 185l119-47 96 14 100-68v165H17" fill="#467275"/>
+    <path d="M17 211l199-37 116 29v47H17" fill="#e4daba"/>
+  </g>
+  <g transform="translate(53 79) rotate(-6)">
+    <rect width="352" height="335" rx="9" fill="#fffcf8" filter="url(#shade)"/>
+    <g clip-path="url(#photo)">
+      <rect width="352" height="253" fill="url(#dusk)"/>
+      <circle cx="218" cy="144" r="48" fill="#ffe5a9"/>
+      <path d="M17 163q78-40 155-5l52 13 111-29v120H17" fill="#ad607b"/>
+      <path d="M17 169h318v87H17" fill="#faad94"/>
+      <path d="M202 175h44m-65 7h58m-33 9h52m-70 8h44m-30 8h48" stroke="#ffdfa1" stroke-width="3" stroke-linecap="round"/>
+      <path d="M17 189q138 0 176 59l142-44v62H17"/>
+      <path d="M70 209q38-81 17-128" stroke="#422944" stroke-width="9" fill="none"/>
+      <path d="M90 89Q44 69 29 113q14-60 61-24Q43 52 36 55q45-17 54 34-6-55 33-62-27 26-33 62 35-51 80-34-32 3-80 34 55-21 72 23-33-27-72-23-43 12-34 50-24-32 34-50"/>
+    </g>
+    <text x="26" y="302" font-family="Georgia,serif" font-size="27" font-style="italic">By the sea</text>
+  </g>
+  <g transform="translate(288 293)">
+    <rect width="264" height="118" rx="17" filter="url(#shade)"/>
+    <rect x="24" y="27" width="17" height="14" rx="3" fill="#f5d5ed"/>
+    <path d="M27 28v-4a5.5 5.5 0 0 1 11 0v4" fill="none" stroke="#f5d5ed" stroke-width="3"/>
+    <text x="54" y="41" font-size="18" font-weight="bold" fill="#fff">Private collection</text>
+    <circle cx="42" cy="79" r="20" fill="#ffd1be"/>
+    <path d="M37 69l15 10-15 10z"/>
+    <path stroke="#e6aed4" stroke-width="4" stroke-linecap="round" d="M81 75v8m8-16v24m8-18v12m8-24v36m8-28v20m8-16v12m8-8v4m8-14v24m8-30v36m8-25v14m8-11v8m8-13v18m8-14v10"/>
+    <text x="196" y="85" fill="white" font-size="16">0:42</text>
+  </g>
+</svg>

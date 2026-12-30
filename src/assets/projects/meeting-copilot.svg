@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#1c2355">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#e0ecff"/><stop offset="1" stop-color="#9099ee"/></linearGradient>
+    <filter id="shade" x="-30%" y="-35%" width="160%" height="180%">
+      <feDropShadow dy="14" stdDeviation="13" flood-color="#1c2355" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <rect x="44" y="38" width="512" height="404" rx="20" fill="#fafaff" filter="url(#shade)"/>
+  <g fill="none" stroke="#585acf" stroke-width="5" stroke-linecap="round">
+    <path d="M73 74v8m8-16v24m8-30v36m8-26v16m8-12v8"/>
+  </g>
+  <text x="121" y="86" font-size="25" font-weight="bold">Meeting Copilot</text>
+  <circle cx="444" cy="78" r="6" fill="#e65478"/>
+  <text x="460" y="84" font-family="monospace" font-size="18">12:48</text>
+  <rect x="69" y="116" width="462" height="83" rx="12" fill="#232752"/>
+  <g transform="translate(92 157)" stroke-width="5" stroke-linecap="round">
+    <path stroke="#9ba7ff" d="M0-3v6m9-8v10m9-19v28m9-36v44m9-33v22m9-17v12m9-10v8m9-14v20m9-28v36m9-44v52m9-45v38m9-27v16m9-11v6m9-9v12m9-19v26m9-18v10m9-8v6m9-11v16m9-22v28m9-36v44m9-49v54m9-44v34m9-27v20m9-14v8m9-12v16m9-22v28m9-36v44m9-32v20m9-14v8m9-11v14m9-23v32m9-40v48m9-44v40m9-29v18m9-12v6m9-8v10"/>
+    <path stroke="#5e649d" d="M324-4v8m9-13v18m9-26v34m9-29v24m9-19v14m9-10v6m9-11v16m9-22v28m9-24v20m9-15v10m9-8v6"/>
+  </g>
+  <circle cx="93" cy="242" r="23" fill="#d7dbff"/>
+  <path d="M78 257a16 16 0 0 1 30 0q-15 14-30 0" fill="#6566ce"/>
+  <circle cx="93" cy="236" r="8" fill="#6566ce"/>
+  <text x="132" y="249" font-size="21" font-weight="bold">When does the pilot start?</text>
+  <rect x="69" y="285" width="462" height="132" rx="13" fill="#e8eaff"/>
+  <path fill="#5654cf" d="M100 300q2 13 14 14-12 2-14 15-2-13-14-15 12-1 14-14"/>
+  <text x="125" y="320" font-size="15" fill="#4845a8" font-weight="bold" letter-spacing="1.5">SUGGESTED ANSWER</text>
+  <text x="90" y="358" font-size="21">The pilot starts on 12 March.</text>
+  <path fill="none" stroke="#585bc0" stroke-width="2" d="M92 377h11l6 6v15H92zM102 377v7h7m-13 4h9m-9 5h7"/>
+  <text x="121" y="395" font-size="17" fill="#494da6">Project timeline · Page 3</text>
+</svg>

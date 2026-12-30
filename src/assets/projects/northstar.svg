@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Arial,sans-serif" fill="#102e38">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#c7f5ee"/><stop offset="1" stop-color="#71b7c0"/></linearGradient>
+    <filter id="shade" x="-30%" y="-35%" width="160%" height="180%">
+      <feDropShadow dy="14" stdDeviation="13" flood-color="#102e38" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" fill="url(#paper)"/>
+  <rect x="46" y="36" width="508" height="408" rx="19" filter="url(#shade)"/>
+  <path fill="#82e9d6" d="M96 53l6 19 19 6-19 6-6 19-6-19-19-6 19-6z"/>
+  <text x="133" y="87" fill="#fff" font-size="29" font-weight="bold">Northstar</text>
+  <path d="M348 95l41-27 35 18 50-28 40 26" fill="none" stroke="#579099" stroke-dasharray="4 4"/>
+  <g fill="#c7f5ee"><circle cx="348" cy="95" r="3"/><circle cx="389" cy="68" r="4"/><circle cx="424" cy="86" r="3"/><circle cx="514" cy="84" r="3"/></g>
+  <path fill="#ffe393" d="M474 43l3 12 12 3-12 3-3 12-3-12-12-3 12-3z"/>
+  <rect x="65" y="121" width="470" height="304" rx="13" fill="#fcfffd"/>
+  <text x="89" y="163" font-size="23" font-weight="bold">Your matches</text>
+  <text x="511" y="162" font-size="15" text-anchor="end" fill="#507478">Best fit first ↓</text>
+  <path d="M89 182h422m-422 78h422m-422 78h422" stroke="#dce7e2"/>
+  <g fill="#dcf4eb"><rect x="89" y="200" width="45" height="45" rx="10"/><rect x="89" y="278" width="45" height="45" rx="10" fill="#fff1c8"/><rect x="89" y="356" width="45" height="45" rx="10" fill="#e5eafa"/></g>
+  <g fill="none" stroke="#207264" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M106 215l-7 7 7 7m11-14 7 7-7 7m-3-17-5 20"/>
+    <path stroke="#936018" d="M97 297l14-7 14 7-14 7zM103 301v7q8 5 16 0v-7m6-4v9"/>
+    <path stroke="#40578a" d="M99 373h24v17H99zm7 0v-5h10v5m-17 7h24m-12-2v5"/>
+  </g>
+  <g font-size="20" font-weight="bold"><text x="149" y="218">Frontend engineer</text><text x="149" y="296">Research fellowship</text><text x="149" y="374">Cloud engineering intern</text></g>
+  <g font-size="16" fill="#51666b"><text x="149" y="240">Full-time · Remote</text><text x="149" y="318">Funding · Graduate study</text><text x="149" y="396">Internship · Hybrid</text></g>
+  <g fill="none" stroke="#e0eeeb" stroke-width="5"><circle cx="478" cy="221" r="28"/><circle cx="478" cy="299" r="28"/><circle cx="478" cy="377" r="28"/></g>
+  <g fill="none" stroke="#20967f" stroke-width="5" transform="translate(478 221) rotate(-90)">
+    <circle r="28" stroke-dasharray="165 176"/><circle cx="-78" r="28" stroke-dasharray="155 176"/><circle cx="-156" r="28" stroke-dasharray="144 176"/>
+  </g>
+  <g font-size="15" font-weight="bold" text-anchor="middle"><text x="478" y="226">94%</text><text x="478" y="304">88%</text><text x="478" y="382">82%</text></g>
+</svg>

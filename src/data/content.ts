@@ -1,3 +1,8 @@
+import meetingCopilot from '../assets/projects/meeting-copilot.svg';
+import northstar from '../assets/projects/northstar.svg';
+import estate from '../assets/projects/estate-access.svg';
+import hr from '../assets/projects/hr-operations.svg';
+import gallery from '../assets/projects/story-gallery.svg';
 import churchLive from '../assets/projects/church-live.svg';
 import current from '../assets/projects/current.svg';
 import clipIt from '../assets/projects/clipit.svg';
@@ -16,6 +21,41 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
+  {
+    title: 'Meeting Copilot',
+    preview: { src: meetingCopilot, alt: 'Audio waveform and a meeting question answered with a citation to the project timeline' },
+    summary: 'Transcribes meetings, picks out questions and suggests answers with citations from workspace documents.',
+    techStack: ['Electron', 'React', 'ASP.NET Core', 'Azure Speech', 'pgvector'],
+    category: 'Desktop / AI',
+  },
+  {
+    title: 'Northstar',
+    preview: { src: northstar, alt: 'Ranked opportunities with example CV match scores for roles and a fellowship' },
+    summary: 'Ranks jobs, internships and funding opportunities against a CV, then helps applicants prepare documents and track follow-ups.',
+    techStack: ['React', 'TypeScript', 'Vite', 'Supabase'],
+    category: 'AI / Automation',
+  },
+  {
+    title: 'Estate Visitor Access',
+    preview: { src: estate, alt: 'A single-entry visitor pass verified at the gate and awaiting admission' },
+    summary: 'A demo where residents issue visitor passes and approve unexpected guests while gate staff verify arrivals and record departures.',
+    techStack: ['React', 'TypeScript', 'ASP.NET Core', 'PostgreSQL'],
+    category: 'Progressive web app',
+  },
+  {
+    title: 'HR Operations Suite',
+    preview: { src: hr, alt: 'New hire checklist with two steps complete and induction still to schedule' },
+    summary: 'A role-based demo covering hiring, onboarding and leave requests from the perspectives of employees, managers and HR staff.',
+    techStack: ['React', 'Fluent UI', 'ASP.NET Core', 'SQL Server'],
+    category: 'Full-Stack',
+  },
+  {
+    title: 'Private Story Gallery',
+    preview: { src: gallery, alt: 'Illustrated sunset photographs and an audio recording in a private collection' },
+    summary: 'A multimedia story site that checks visitor access before serving each photo, video or audio recording.',
+    techStack: ['HTML', 'JavaScript', 'Cloudflare Workers'],
+    category: 'Web',
+  },
   {
     title: 'Church Live Assistant',
     preview: { src: churchLive, alt: 'A spoken verse matched to Psalm 23, ready for an operator to review before projection' },
@@ -55,36 +95,6 @@ export const projectsData: Project[] = [
     techStack: ['React', 'TypeScript', 'Gemini AI', 'Vite'],
     category: 'AI / Automation',
     githubUrl: 'https://github.com/Danieleyeta/careercrafter-AI',
-  },
-  {
-    title: 'Meeting Copilot',
-    summary: 'Transcribes meetings, picks out questions and suggests answers with citations from workspace documents.',
-    techStack: ['Electron', 'React', 'ASP.NET Core', 'Azure Speech', 'pgvector'],
-    category: 'Desktop / AI',
-  },
-  {
-    title: 'Northstar',
-    summary: 'Ranks jobs, internships and funding opportunities against a CV, then helps applicants prepare documents and track follow-ups.',
-    techStack: ['React', 'TypeScript', 'Vite', 'Supabase'],
-    category: 'AI / Automation',
-  },
-  {
-    title: 'Estate Visitor Access',
-    summary: 'A demo where residents issue visitor passes and approve unexpected guests while gate staff verify arrivals and record departures.',
-    techStack: ['React', 'TypeScript', 'ASP.NET Core', 'PostgreSQL'],
-    category: 'Progressive web app',
-  },
-  {
-    title: 'HR Operations Suite',
-    summary: 'A role-based demo covering hiring, onboarding and leave requests from the perspectives of employees, managers and HR staff.',
-    techStack: ['React', 'Fluent UI', 'ASP.NET Core', 'SQL Server'],
-    category: 'Full-Stack',
-  },
-  {
-    title: 'Private Story Gallery',
-    summary: 'A multimedia story site that checks visitor access before serving each photo, video or audio recording.',
-    techStack: ['HTML', 'JavaScript', 'Cloudflare Workers'],
-    category: 'Web',
   },
   {
     title: 'GreatKart',
