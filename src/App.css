@@ -228,6 +228,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .section-heading h2, .about h2 { font-size: 39px; }
   .project-copy h3 { font-size: 36px; }
   .project-controls { grid-template-columns: 1fr auto; }
+  .project-dots button { width: 24px; }
+  .project-dots button.is-active { width: 40px; }
   .project-count { display: none; }
   .archive-row { grid-template-columns: 34px 1fr; gap: 12px; }
   .archive-actions { grid-column: 2; }

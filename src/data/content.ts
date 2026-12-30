@@ -1,3 +1,4 @@
+import current from '../assets/projects/current.svg';
 import clipIt from '../assets/projects/clipit.svg';
 import fraud from '../assets/projects/fraud.svg';
 import career from '../assets/projects/career.svg';
@@ -14,6 +15,14 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
+  {
+    title: 'Current',
+    preview: { src: current, alt: 'Illustrated Current briefing with a satellite story and a list of the latest technology news' },
+    summary: 'Current turns technology news into short, illustrated briefings. Readers can follow topics, save stories and explore what changed and why it matters.',
+    techStack: ['React', 'TypeScript', 'Vite', 'Express', 'PostgreSQL'],
+    category: 'Full-Stack',
+    liveUrl: 'https://current-brief-de.vercel.app/',
+  },
   {
     title: 'ClipIt',
     preview: { src: clipIt, alt: 'Illustration of a sunset video with a selected clip on the editing timeline' },

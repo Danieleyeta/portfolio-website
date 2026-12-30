@@ -92,8 +92,8 @@ function App() {
     window.localStorage.setItem('portfolio-theme', theme);
   }, [theme]);
 
-  const featuredProjects = projectsData.slice(0, 3);
-  const remainingProjects = projectsData.slice(3);
+  const featuredProjects = projectsData.filter((project) => project.preview);
+  const remainingProjects = projectsData.filter((project) => !project.preview);
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -233,7 +233,7 @@ function App() {
           <div className={showAllProjects ? 'project-archive is-open' : 'project-archive'} id="project-archive">
             {remainingProjects.map((project, index) => (
               <article className="archive-row" key={project.title}>
-                <span>{String(index + 4).padStart(2, '0')}</span>
+                <span>{String(featuredProjects.length + index + 1).padStart(2, '0')}</span>
                 <div><h3>{project.title}</h3><p>{project.category ?? 'Project'} · {project.techStack.join(', ')}</p></div>
                 <div className="archive-actions">
                   {project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Site <ArrowUpRight size={15} /></a>}

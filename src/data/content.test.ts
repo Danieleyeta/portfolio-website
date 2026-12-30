@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { contactInfo } from './about';
 import { footerNavigation, primaryNavigation } from './navigation';
-import { projects } from './projects';
+import { projectsData as projects } from './content';
 
 describe('portfolio content', () => {
   it('uses unique navigation targets and project titles', () => {

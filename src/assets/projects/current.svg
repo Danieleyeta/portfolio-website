@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="#182f2c" font-family="Georgia, serif">
+  <defs>
+    <linearGradient id="sand" x2="1" y2="1"><stop stop-color="#ffe8c5"/><stop offset="1" stop-color="#f8a278"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dy="13" stdDeviation="12" flood-color="#832d14" flood-opacity=".26"/></filter>
+    <clipPath id="sky"><rect x="76" y="180" width="213" height="145" rx="9"/></clipPath>
+    <g id="panel"><rect width="53" height="27" rx="2" fill="#508d99" stroke="#fff1ca" stroke-width="2"/><path d="M13 0v27M26 0v27M39 0v27M0 13h53" stroke="#bae1d5"/></g>
+  </defs>
+  <rect width="600" height="480" fill="url(#sand)"/>
+  <rect x="48" y="34" width="504" height="412" rx="16" fill="#fbfaf5" filter="url(#shadow)"/>
+  <g fill="none" stroke="#ed531f" stroke-width="3.5" stroke-linecap="round">
+    <path d="M77 80h34m-30 6h26M83 79a11 11 0 0 1 22 0M94 59v3m-14 3 2 2m24 0 2-2m-31 8h2m30 0h2"/>
+  </g>
+  <g font-weight="bold">
+    <text x="121" y="86" font-size="34" letter-spacing="-1.6">Current</text>
+    <text x="76" y="154" font-size="40" letter-spacing="-1.6">Today’s brief<tspan fill="#ed531f">.</tspan></text>
+    <text x="76" y="389" font-size="24">Latest stories</text>
+  </g>
+  <path d="M76 107h448M76 350h448" stroke="#d6d7ca"/>
+  <rect x="395" y="56" width="129" height="36" rx="18"/>
+  <text x="459" y="80" font-size="15" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="white">Get the brief ↗</text>
+  <g clip-path="url(#sky)">
+    <rect x="76" y="180" width="213" height="145" fill="#173c41"/>
+    <circle cx="242" cy="215" r="22" fill="#ff8047"/>
+    <path d="M87 220h5m-2.5-2.5v5M175 195h7m-3.5-3.5v7M219 254h8m-4-4v8M128 277h6m-3-3v6M258 244h4m-2-2v4" stroke="#fff1cb" stroke-width="1.6"/>
+    <circle cx="239" cy="456" r="180" fill="#78c6c2" stroke="#d2f1da" stroke-width="5"/>
+    <path fill="#2b8383" d="M124 327q40-29 65-27l11 10 32-9 13 9-24 18zm102-45 19 10 39-4 21 19v-26z"/>
+    <ellipse cx="181" cy="245" rx="136" ry="28" transform="rotate(-22 181 245)" stroke="#f4e3ae" stroke-dasharray="4 5" fill="none"/>
+    <g transform="translate(164 242) rotate(25)">
+      <path d="M-58 0H58" stroke="#fbecbd" stroke-width="6"/>
+      <use href="#panel" x="-74" y="-14"/><use href="#panel" x="21" y="-14"/>
+      <rect x="-15" y="-20" width="30" height="40" rx="5" fill="#ffad4f"/>
+      <path d="M-15 8h30v8h-30z" fill="#ef5923"/>
+      <path d="M-18-34a18 18 0 0 0 36 0" fill="#ffffe5"/>
+      <path d="M0-32v-9" stroke="#ffffe5" stroke-width="3"/>
+    </g>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="bold" fill="#c44119">
+    <text x="312" y="196" font-size="13" letter-spacing="2">SPACE</text>
+    <text x="312" y="320" font-size="16">Read full brief →</text>
+  </g>
+  <text x="311" y="228" font-size="23" font-weight="bold"><tspan>How satellites</tspan><tspan x="311" dy="27">bring broadband</tspan><tspan x="311" dy="27">to remote towns</tspan></text>
+  <g stroke-width="6" stroke-linecap="round"><path d="M80 412h177m36 0h125" stroke="#dcded5"/><path d="M462 412h58" stroke="#f3bea3"/></g>
+</svg>
